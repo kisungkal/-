@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morning Briefing Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="header slide-in-top">
+            <div class="header-content">
+                <h1>Morning Briefing</h1>
+                <p class="subtitle">기획팀(Planning Group) 김기성 님, 좋은 아침입니다.</p>
+            </div>
+            <div class="header-date" id="current-date"></div>
+        </header>
+
+        <!-- Main Grid -->
+        <main class="dashboard-grid">
+            <!-- Top: Weather -->
+            <section class="card weather-card fade-in" style="--delay: 0.1s">
+                <div class="card-header">
+                    <h2>🌤️ Today's Weather</h2>
+                    <span class="auto-refresh-badge">Live</span>
+                </div>
+                <div class="weather-content">
+                    <div class="weather-main">
+                        <div class="temp-current">24°C</div>
+                        <div class="temp-hl">H: 28°C / L: 19°C</div>
+                    </div>
+                    <div class="weather-details">
+                        <div class="detail-item">
+                            <span class="label">강수 확률 (출퇴근)</span>
+                            <span class="value">10%</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">미세먼지</span>
+                            <span class="value status-good">좋음</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">초미세먼지</span>
+                            <span class="value status-normal">보통</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Middle: Economics -->
+            <section class="card economics-card fade-in" style="--delay: 0.2s">
+                <div class="card-header">
+                    <h2>📈 Economics Indicators</h2>
+                </div>
+                <div class="economic-grid">
+                    <!-- Exchange Rates -->
+                    <div class="eco-group">
+                        <h3>환율 (Exchange Rates)</h3>
+                        <div class="eco-item">
+                            <span class="label">USD / KRW</span>
+                            <div class="value-group">
+                                <span class="value">1,350.50</span>
+                                <span class="change up">▲ 2.10</span>
+                            </div>
+                        </div>
+                        <div class="eco-item">
+                            <span class="label">JPY(100) / KRW</span>
+                            <div class="value-group">
+                                <span class="value">889.20</span>
+                                <span class="change down">▼ 1.50</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Stock Market -->
+                    <div class="eco-group">
+                        <h3>증시 (Stock Market)</h3>
+                        <div class="eco-item">
+                            <span class="label">KOSPI</span>
+                            <div class="value-group">
+                                <span class="value">2,750.12</span>
+                                <span class="change up">▲ 15.20</span>
+                            </div>
+                        </div>
+                        <div class="eco-item">
+                            <span class="label">KOSDAQ</span>
+                            <div class="value-group">
+                                <span class="value">890.45</span>
+                                <span class="change down">▼ 3.12</span>
+                            </div>
+                        </div>
+                        <div class="eco-item">
+                            <span class="label">S&P 500</span>
+                            <div class="value-group">
+                                <span class="value">5,200.80</span>
+                                <span class="change up">▲ 25.10</span>
+                            </div>
+                        </div>
+                        <div class="eco-item">
+                            <span class="label">NASDAQ</span>
+                            <div class="value-group">
+                                <span class="value">16,400.50</span>
+                                <span class="change up">▲ 120.30</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Interest Rates -->
+                    <div class="eco-group">
+                        <h3>금리 (Interest Rates)</h3>
+                        <div class="eco-item">
+                            <span class="label">국고채 3년물</span>
+                            <div class="value-group">
+                                <span class="value">3.45%</span>
+                                <span class="change up">▲ 0.02%p</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bottom: Calendar -->
+            <section class="card calendar-card fade-in" style="--delay: 0.3s">
+                <div class="card-header">
+                    <h2>📅 Monthly Calendar & Milestones</h2>
+                    <span class="month-title" id="month-title"></span>
+                </div>
+                <div class="calendar-wrapper">
+                    <div class="calendar-header">
+                        <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+                    </div>
+                    <div class="calendar-grid" id="calendar-grid">
+                        <!-- JS generated -->
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
